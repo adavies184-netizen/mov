@@ -1,0 +1,16 @@
+SEVALLA BUILD FIX
+
+1. Extract this ZIP into:
+   C:\Users\adavi\OneDrive\Documents\GitHub\mov
+
+2. If Windows asks, choose to merge the folder.
+
+3. Return to GitHub Desktop. You should see this new file:
+   build\sites-vite-plugin.ts
+
+4. In Summary, enter:
+   Add required build support file
+
+5. Click Commit to main, then Push origin.
+
+Sevalla should automatically start a fresh deployment.
