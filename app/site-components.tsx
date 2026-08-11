@@ -1,0 +1,13 @@
+import Link from "next/link";
+
+export function Logo(){return <Link className="logo" href="/"><span>◆</span> VYDE</Link>}
+
+export function SiteHeader(){return <header className="site-header"><Logo/><nav aria-label="Main navigation"><Link href="/features">Features</Link><Link href="/download">Download</Link><Link href="/pricing">Pricing</Link><Link href="/help">Help</Link></nav><Link className="nav-cta" href="/download">Download free</Link></header>}
+
+export function SiteFooter(){return <footer className="site-footer"><div className="footer-top"><div><Logo/><p>Simple, powerful video editing<br/>for every kind of creator.</p></div><div className="footer-links"><div><b>Product</b><Link href="/features">Features</Link><Link href="/download">Download</Link><Link href="/pricing">Pricing</Link></div><div><b>Support</b><Link href="/help">Help centre</Link><Link href="/contact">Contact</Link><a href="https://github.com/adavies184-netizen/mov/">GitHub</a></div><div><b>Legal</b><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link><Link href="/cookies">Cookies</Link></div></div></div><div className="footer-bottom"><span>© 2026 Northstar Ride Ltd. All rights reserved.</span><span>Made for creators everywhere.</span></div></footer>}
+
+export function EditorMock(){return <div className="editor-mock"><div className="editor-bar"><i/><i/><i/><span>my_first_story.vyde</span><b>Export</b></div><div className="editor-body"><aside><span>＋</span><span>▣</span><span>♪</span><span>T</span><span>✦</span></aside><div className="editor-stage"><div className="player"><div className="player-art"><span>PLAY YOUR<br/><strong>STORY</strong></span></div><button aria-label="Play preview">▶</button></div><div className="timeline-ui"><div className="ruler"/><div className="timeline-head"/><div className="video-track"><i/><i/><i/><i/></div><div className="audio-track"/></div></div></div></div>}
+
+export function PageHero({kicker,title,accent,children}:{kicker:string,title:string,accent:string,children:React.ReactNode}){return <section className="page-hero aurora-surface"><div className="aurora-glow"/><div className="section-kicker">{kicker}</div><h1>{title}<br/><span>{accent}</span></h1><div className="page-lede">{children}</div></section>}
+
+export function LegalPage({title,updated,children}:{title:string,updated:string,children:React.ReactNode}){return <><SiteHeader/><main><section className="legal-hero"><div className="section-kicker">VYDE LEGAL</div><h1>{title}</h1><p>Last updated {updated}</p></section><article className="legal-copy">{children}</article></main><SiteFooter/></>}
