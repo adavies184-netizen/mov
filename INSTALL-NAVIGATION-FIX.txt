@@ -1,0 +1,13 @@
+VYDE NAVIGATION AND PERFORMANCE UPDATE
+
+1. Extract this ZIP into:
+   C:\Users\adavi\OneDrive\Documents\GitHub\mov
+
+2. Choose to merge folders and replace files if Windows asks.
+
+3. In GitHub Desktop, enter this Summary:
+   Fix navigation and improve page performance
+
+4. Click Commit to main, then Push origin.
+
+5. Wait for Sevalla to finish its automatic deployment.
